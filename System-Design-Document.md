@@ -386,7 +386,7 @@ and the long term statistics.
 | `testing/serve.py` | Simulates the endpoints of all models (`python serve.py --device safetech`) |
 | `testing/*.json` | Payload fixtures per model |
 | `testing/endpoint_matrix.py` | Compares fixture keys with the endpoints referenced in the device configuration (finds unused endpoints) |
-| `testing/link_hass_pontos.sh` | Hard-links the repository into a Home Assistant instance |
+| `testing/link_pontos.sh` | Hard-links the repository into a Home Assistant instance |
 | hassfest workflow | Manifest and translation validation |
 | HACS validate workflow | Repository validation (brands, manifest, description, topics, issues, license) |
 | Check Version workflow | Fails on a lowered version and when the integration changed without a version bump |
